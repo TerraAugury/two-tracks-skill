@@ -12,8 +12,7 @@ In Claude Code:
     /plugin marketplace add TerraAugury/two-tracks-skill
     /plugin install two-tracks@two-tracks
 
-Update later with `/plugin marketplace update two-tracks`. The repo is private: your `gh`/git
-login needs read access to it.
+Update later with `/plugin marketplace update two-tracks`.
 
 Then, in a repo's main checkout: "set this repo up with two tracks".
 
