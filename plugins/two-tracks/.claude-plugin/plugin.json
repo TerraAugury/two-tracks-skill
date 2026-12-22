@@ -1,0 +1,9 @@
+{
+  "name": "two-tracks",
+  "version": "1.0.0",
+  "description": "Sets up the Track A / Track B branch system in a GitHub repo",
+  "license": "MIT",
+  "author": {
+    "name": "TerraAugury"
+  }
+}

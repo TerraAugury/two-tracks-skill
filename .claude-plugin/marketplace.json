@@ -1,0 +1,16 @@
+{
+  "name": "two-tracks",
+  "owner": {
+    "name": "TerraAugury"
+  },
+  "plugins": [
+    {
+      "name": "two-tracks",
+      "source": "./plugins/two-tracks",
+      "description": "Track A / Track B branch system: track-b, release/staging, release/production, worktrees, /release and /housekeeping"
+    }
+  ],
+  "metadata": {
+    "description": "Track A / Track B branch system for Claude Code"
+  }
+}
